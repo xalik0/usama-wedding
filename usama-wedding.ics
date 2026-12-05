@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//Usama Hadi//EN
+BEGIN:VEVENT
+SUMMARY:Wedding of Malik Muhammad Usama Hadi
+DTSTART:20261227T180000
+DTEND:20261227T220000
+LOCATION:life qilla marquee Chak No. 117, Pakistan
+DESCRIPTION:You are cordially invited to celebrate the wedding of Malik Muhammad Usama Hadi.
+END:VEVENT
+END:VCALENDAR
